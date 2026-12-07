@@ -4,7 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { CommandMenu } from "@/components/command-menu";
 import { Metadata } from "next";
 import { Section } from "@/components/ui/section";
-import { GlobeIcon, MailIcon, PhoneIcon } from "lucide-react";
+import { GlobeIcon, MailIcon, PhoneIcon, VideoIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { RESUME_DATA } from "@/data/resume-data";
 
@@ -181,6 +181,29 @@ export default function Page() {
         </Section>
 
         <Section>
+          <h2 className="text-xl font-bold">Featured In</h2>
+          {RESUME_DATA.videos.map((video) => (
+            <Card key={video.title}>
+              <CardHeader>
+                <div className="flex items-center justify-between gap-x-2 text-base">
+                  <h3 className="font-semibold leading-none">
+                    <a className="hover:underline" href={video.link} target="_blank">
+                      {video.title}
+                    </a>
+                  </h3>
+                  <a href={video.link} target="_blank" className="text-muted-foreground hover:text-foreground">
+                    <VideoIcon className="size-4" />
+                  </a>
+                </div>
+              </CardHeader>
+              <CardContent className="mt-2 text-xs print:text-[10px]">
+                {video.description}
+              </CardContent>
+            </Card>
+          ))}
+        </Section>
+
+        <Section>
           <h2 className="text-xl font-bold">Leadership</h2>
           {RESUME_DATA.leadership.map((work) => {
             return (
@@ -210,18 +233,6 @@ export default function Page() {
           })}
         </Section>
 
-        <Section>
-          <h2 className="text-xl font-bold">Skills</h2>
-          <div className="flex flex-wrap gap-1">
-            {RESUME_DATA.skills.map((skill) => {
-              return (
-                <Badge className="print:text-[10px]" key={skill}>
-                  {skill}
-                </Badge>
-              );
-            })}
-          </div>
-        </Section>
 
        {/* <Section className="print-force-new-page scroll-mb-16">
           <h2 className="text-xl font-bold">Projects</h2>

@@ -29,7 +29,7 @@ export const RESUME_DATA = {
     "Research Engineer building ML-driven automation and prediction systems.",
   summary:
     "I'm a Research Engineer at Strala in San Francisco, working on ML pipelines and LLM-powered systems. I hold an M.Sc. in Computer Science from the Technical University of Munich, with my thesis completed at the University of Cambridge. My experience spans backend development, ML research, and system optimization across Python, Kotlin, and various web technologies.",
-  avatarUrl: "https://avatars.githubusercontent.com/u/6844162?v=4",
+  avatarUrl: "/profile_pic.jpg",
   personalWebsiteUrl: "https://flohop.com",
   contact: {
     email: "hoppe.florian02@gmail.com",
@@ -161,6 +161,18 @@ export const RESUME_DATA = {
     "PostgreSQL",
     "GCP",
     "GraphQL",
+  ],
+  videos: [
+    {
+      title: "TypeSafe AI",
+      description: "Jev in action — eliminating bottlenecks in the claims lifecycle",
+      link: "https://lnkd.in/p/ebQtZj2s",
+    },
+    {
+      title: "G-Research",
+      description: "ICML 2026 research spotlight — Controllable Personality Sliders for LLMs",
+      link: "https://lnkd.in/p/e24baYUR",
+    },
   ],
   projects: [
     {
