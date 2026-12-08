@@ -102,7 +102,7 @@ export const RESUME_DATA = {
       start: "Aug 2026",
       location: "San Francisco",
       end: "Present",
-      description: "Built a claims-workflow dependency detector using heuristics and LLMs to guide feature planning. Developed a reserve-prediction pipeline blending tree-based forecasts with LLM-adjusted distributions. Integrated CREMA autoscaling with Cloud Run workers, reducing job queue wait time by 50% and worker costs by 10%.",
+      description: "Built a claims-workflow dependency detector using heuristics and LLMs to guide feature planning. Integrated CREMA autoscaling with Cloud Run workers, reducing job queue wait time by 50% and worker costs by 10%.",
     },
     {
       company: "University of Cambridge",
